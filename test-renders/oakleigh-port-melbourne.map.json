@@ -1,0 +1,5 @@
+{
+  "destination": "Port Melbourne", "minutes": 25, "distance": 19, "unit": "km",
+  "places": ["Oakleigh", "Albert Park", "South Melbourne", "Fawkner Park", "Yarra River"],
+  "accent": "#2f7cf6", "seed": 7
+}
